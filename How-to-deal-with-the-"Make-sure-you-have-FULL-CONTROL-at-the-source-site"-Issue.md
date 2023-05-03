@@ -1,4 +1,4 @@
-I might encounter the  "Make sure you have FULL CONTROL at the source site" error. Sometimes it has nothing to do with the lack of permissions. It could be MFA, Internet Explorer browser cache, some security policy, or any number of things. I am going to add several options you can try to resolve it or at least troubleshoot it a little further.
+You might encounter the  "Make sure you have FULL CONTROL at the source site" error or some other _nonsense_ errors. Sometimes it has nothing to do with the lack of permissions. It could be MFA, Internet Explorer browser cache, some security policy, or any number of things. I am going to add several options you can try to resolve it or at least troubleshoot it a little further.
 
 ## Run the Migrator with the Clear Credentials Cache Flag
 
