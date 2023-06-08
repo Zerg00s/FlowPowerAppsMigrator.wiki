@@ -69,9 +69,6 @@ For simplicity, by default, we are using the browser for authenticating against 
 
 ![image](https://user-images.githubusercontent.com/2797648/236010992-ffe0cdcf-3876-4e73-bcfe-ce9c702dafe1.png)
 
-
-![image](https://user-images.githubusercontent.com/2797648/236011368-3bb63634-e9ee-4896-937b-1f9f56a19e78.png)
-
 If you are migrating between two different SharePoint tenants, you can repeat the same steps above for the second SharePoint Online tenant. 
 
 If you managed to connect to the SharePoint site(s) using PowerShell and the SharePoint-Only App Id (Client Id) and App Secret (Client Secret), then you can apply this approach in the Migrator:
